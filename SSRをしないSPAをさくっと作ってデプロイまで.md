@@ -18,7 +18,6 @@ AWS_ACCESS_KEY_ID=xxxxxxxxxxxxxxx
 AWS_SECRET_ACCESS_KEY=xxxxxxxxxxxxxxx
 AWS_DEFAULT_REGION=ap-northeast-1
 AWS_REGION=ap-northeast-1
-AWS_SESSION_TOKEN=xxxxxxxxxxxxxxx
 ```
 
 ### docker-compose.yml
@@ -71,8 +70,8 @@ docker-compose run node npx create-react-app . --typescript
 
 # 2. 起動
 docker-compose up -d
-## https-portalの初回起動時に`https-portal/dhparam.pem`が作成されますが、完了まで（内容が書き終わるまで）そこそこ時間がかかります。
-## コーヒーでも淹れながら気長に待ちましょう。
+# https-portalの初回起動時に`https-portal/dhparam.pem`が作成されますが、内容が書き終わるまでそこそこ時間がかかります。
+# コーヒーでも淹れながら気長に待ちましょう。
 
 # 3. コンテナに入ってAmplifyでデプロイ設定
 docker-compose exec node bash
